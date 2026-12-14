@@ -31,6 +31,7 @@ const primary = {
         { name: 'Backend Architecture', icon: TbStack2 },
     ],
     usedIn: [
+        { name: 'CodeOnboard', section: 'Projects', target: 'project-codeonboard' },
         { name: 'RiskDesk', section: 'Projects', target: 'project-riskdesk' },
         { name: 'OpsPulse', section: 'Projects', target: 'project-opspulse' },
         { name: 'WorkOS Backend', section: 'Projects', target: 'project-workos' },

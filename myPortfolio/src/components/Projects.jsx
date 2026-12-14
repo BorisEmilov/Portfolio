@@ -18,6 +18,15 @@ const categories = [
         featured: true,
         projects: [
             {
+                id: 'project-codeonboard',
+                name: 'CodeOnboard',
+                status: 'In Development',
+                url: 'https://github.com/BorisEmilov/CodeOnboard',
+                description:
+                    'Backend for understanding unfamiliar GitHub repositories. It imports a repo and branch through the GitHub API, stores projects, branches and files in PostgreSQL, and chunks and embeds every file locally into Supabase pgvector for RAG, with sha-based incremental re-sync. Modular clean architecture, JWT auth with rotating refresh tokens in Redis, and an MCP server so AI agents can browse the indexed code.',
+                tags: ['TypeScript', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'pgvector', 'Redis', 'RAG', 'MCP', 'Zod'],
+            },
+            {
                 id: 'project-riskdesk',
                 name: 'RiskDesk',
                 status: 'In Development',
